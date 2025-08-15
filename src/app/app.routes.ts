@@ -1,3 +1,5 @@
-import { Routes } from '@angular/router';
+import { WeatherNowComponent } from './weather/components/weather-now/weather-now.component';
 
-export const routes: Routes = [];
+export const routes = [
+  { path: '', loadComponent: () => import('./weather/components/weather-now/weather-now.component').then(c => c.WeatherNowComponent) }
+];

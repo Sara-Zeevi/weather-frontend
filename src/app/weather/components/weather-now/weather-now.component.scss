@@ -1,0 +1,93 @@
+.weather-container {
+  width: 350px;                 
+  margin: 3rem auto 0 auto;
+
+  padding: 2rem; 
+  border-radius: 15px;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  text-align: left;
+  box-shadow: 0 30px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.weather-header {
+  text-align: center;
+  margin-bottom: 1rem;
+   justify-content: center;
+}
+
+.weather-header h2 {
+  margin: 0;
+  font-size: 2.2rem; 
+  font-weight: bold;
+}
+
+.weather-header .description {
+  margin: 0.2rem 0 0 0; 
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+
+.weather-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; 
+}
+
+.temperature {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.4rem; 
+}
+
+.temperature .temp-value {
+  font-size: 3.2rem;
+  font-weight: bold;
+}
+
+.temperature .label {
+  font-size: 1rem;
+  font-weight: 500;
+  align-self: flex-end;
+}
+
+
+.details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4rem; 
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.2rem 0; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.detail-row .label {
+  font-weight: bold;
+}
+
+.detail-row .data {
+  font-weight: normal;
+}
+
+
+.weather-clear { background: linear-gradient(to top, #56ccf2, #2f80ed); }
+.weather-cloudy { background: linear-gradient(to top, #bdc3c7, #2c3e50); }
+.weather-rain { background: linear-gradient(to top, #4e54c8, #8f94fb); }
+.weather-snow { background: linear-gradient(to top, #e0eafc, #cfdef3); }
+.weather-default { background: linear-gradient(to top, #6a11cb, #2575fc); }
+
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+}

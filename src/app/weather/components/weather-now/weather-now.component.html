@@ -1,0 +1,30 @@
+<div *ngIf="weatherNow; else loading" [ngClass]="getBackgroundClass()" class="weather-container">
+  <div class="weather-header">
+    <h2>{{ environment.WEATHER_TITLES.CITY }}: {{ weatherNow.city }}</h2>
+    <p class="description">{{ environment.WEATHER_TITLES.DESCRIPTION | titlecase }}</p>
+  </div>
+
+  <div class="weather-main">
+    <div class="temperature">
+      <span class="temp-value">{{ weatherNow.tempC | number:'1.0-1' }}°C</span>
+      <span class="label">{{ environment.WEATHER_TITLES.TEMPERATURE }}</span>
+    </div>
+<hr>
+    <div class="details">
+      <div class="detail-row">
+        <span class="label">{{ environment.WEATHER_TITLES.HUMIDITY }} :  {{ weatherNow.humidityPercent }}%</span>
+       
+      </div>
+      <div class="detail-row">
+        <span class="label">{{ environment.WEATHER_TITLES.WIND }} :  {{ weatherNow.windKph | number:'1.0-1' }} kph</span>
+      </div>
+      <div class="detail-row">
+        <span class="label">{{ environment.WEATHER_TITLES.OBSERVED }} :  {{ weatherNow.observedAtUtc | date:'short' }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<ng-template #loading>
+  <p class="loading">Loading current weather...</p>
+</ng-template>
